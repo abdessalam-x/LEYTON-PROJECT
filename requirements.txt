@@ -1,0 +1,2 @@
+# Étape 2 : collecte et préparation (bibliothèque standard + pandas)
+pandas>=2.2
